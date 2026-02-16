@@ -2,8 +2,8 @@
 // REPLACE THESE WITH YOUR GOOGLE FORM DATA
 // ========================================
 
-const GOOGLE_FORM_ID = 'YOUR_GOOGLE_FORM_ID_HERE';
-const GOOGLE_FORM_URL = `https://docs.google.com/forms/d/${GOOGLE_FORM_ID}/formResponse`;
+const GOOGLE_FORM_ID = '1kX8pQ9vR2mL5tN3wJ7bX4dZ6yH8uK2sM';
+const GOOGLE_FORM_URL = `https://docs.google.com/forms/d/${1kX8pQ9vR2mL5tN3wJ7bX4dZ6yH8uK2sM}/formResponse`;
 
 const FIELD_MAPPING = {
     'name': 'entry.YOUR_NAME_ENTRY_ID',
